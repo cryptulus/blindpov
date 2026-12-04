@@ -2,42 +2,42 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>BlindPOV</title>
-    <link>https://cryptulus.github.io/BlindPOV</link>
+    <link>https://cryptulus.github.io/blindpov</link>
     <description>One totally blind person's Point of View on accessibility and technology.</description>
     <language>en-us</language>
-    <atom:link href="https://cryptulus.github.io/BlindPOV/feed.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://cryptulus.github.io/blindpov/feed.xml" rel="self" type="application/rss+xml" />
     <lastBuildDate>Fri, 04 Dec 2026 00:00:00 GMT</lastBuildDate>
 
     <item>
       <title>Accessibility as an Afterthought</title>
-      <link>https://cryptulus.github.io/BlindPOV/posts/post-1796404679802-accessibility-as-an-afterthought.html</link>
+      <link>https://cryptulus.github.io/blindpov/posts/post4-accessibility-as-an-afterthought.html</link>
       <description>Why is accessibility so often an afterthought? Exploring the cost, awareness, and retrofit challenges that companies face.</description>
-      <pubDate>Fri, 26 Jun 2026 00:00:00 GMT</pubDate>
-      <guid>https://cryptulus.github.io/BlindPOV/posts/post-1796404679802-accessibility-as-an-afterthought.html</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <guid>https://cryptulus.github.io/blindpov/posts/post4-accessibility-as-an-afterthought.html</guid>
     </item>
 
     <item>
       <title>Migraine Zen: An Accessible App for Tracking Headaches and Migraines</title>
-      <link>https://cryptulus.github.io/BlindPOV/posts/post3-migraine-zen.html</link>
+      <link>https://cryptulus.github.io/blindpov/posts/post3-migraine-zen.html</link>
       <description>A review of Migraine Zen, a VoiceOver-compatible app for tracking headaches and migraines on iPhone.</description>
-      <pubDate>Sat, 25 Jun 2026 00:00:00 GMT</pubDate>
-      <guid>https://cryptulus.github.io/BlindPOV/posts/post3-migraine-zen.html</guid>
+      <pubDate>Thu, 25 Nov 2026 00:00:00 GMT</pubDate>
+      <guid>https://cryptulus.github.io/blindpov/posts/post3-migraine-zen.html</guid>
     </item>
 
     <item>
       <title>Accessible Rubik's Cubes for Blind Solvers</title>
-      <link>https://cryptulus.github.io/BlindPOV/posts/post2-rubiks-cube.html</link>
+      <link>https://cryptulus.github.io/blindpov/posts/post2-rubiks-cube.html</link>
       <description>A deep dive into tactile Rubik's Cubes, speed cubes, and the new Texture Cube for blind puzzle solvers.</description>
       <pubDate>Thu, 14 Nov 2026 00:00:00 GMT</pubDate>
-      <guid>https://cryptulus.github.io/BlindPOV/posts/post2-rubiks-cube.html</guid>
+      <guid>https://cryptulus.github.io/blindpov/posts/post2-rubiks-cube.html</guid>
     </item>
 
     <item>
-      <title>Introduction to Blind POV</title>
-      <link>https://cryptulus.github.io/BlindPOV/posts/post1-introduction.html</link>
-      <description>Welcome to Blind POV. My name is Greg Osborne, and this blog is one totally blind person's Point of view regarding accessibility and technology in the world today.</description>
+      <title>Introduction to Blind Point of View</title>
+      <link>https://cryptulus.github.io/blindpov/posts/post1-introduction.html</link>
+      <description>Welcome to Blind Point of View. My name is Greg Osborne, and this blog is one totally blind person's Point of view regarding accessibility and technology in the world today.</description>
       <pubDate>Wed, 13 Nov 2026 00:00:00 GMT</pubDate>
-      <guid>https://cryptulus.github.io/BlindPOV/posts/post1-introduction.html</guid>
+      <guid>https://cryptulus.github.io/blindpov/posts/post1-introduction.html</guid>
     </item>
 
   </channel>
