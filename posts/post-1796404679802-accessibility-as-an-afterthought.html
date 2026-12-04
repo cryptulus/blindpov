@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessibility as an Afterthought - blindpov</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header>
+    <h1><a href="https://cryptulus.github.io/blindpov/">Blind Point of View</a></h1>
+    <p>One totally blind person's Point of View on accessibility and technology.</p>
+  </header>
+
+  <nav aria-label="Main navigation">
+    <ul>
+      <li><a href="https://cryptulus.github.io/blindpov/">Home</a></li>
+      <li><a href="/about/">About</a></li>
+    </ul>
+  </nav>
+
+  <main id="main-content" class="post">
+    <h1>Accessibility as an Afterthought</h1>
+    <div class="post-meta">
+      <p>Published: June 26, 2026</p>
+    </div>
+    <div class="post-content">
+<p>If you have a disability or special needs, you've probably run into things that frustrate you. From a lack of empathy to widespread inaccessibility, the world outside your own experience can feel like it simply doesn't care. Why is that?</p><p>In our heads, ramps, text-to-speech, sign language, and other accommodations should be easy to provide. The reality is quite different. Why? If you dig into it, you'll find several reasons. Sometimes it's purely a cost issue. Despite my need or yours, the hardest thing for companies to get past is often the numbers. For any given group of disabled or special needs people in the world, they're in the minority. How many of those minority people will actually visit that location or use that product? Sometimes that's the only question that gets asked. The numbers just don't work out in a world whose bottom line is the most important figure of all.</p><p>In other cases, it's not a numbers game at all. No one simply thinks about it. From a software developer to an engineer, to the owner or board of directors—if someone doesn't have a personal stake, such as being disabled themselves or having someone close to them who is, it never crosses their mind to build accessibility in until or unless it's brought to their attention. Often, at that point, the product is already out there. Costs are invested in the existing service or product. Re-engineering is not only a low priority, but also looks like the worst possible option. Re-designing, re-testing, and re-manufacturing simply take up too much time, effort, and resources. Why lose money when they can make money on their existing service or product?</p><p>In some cases, we do see major companies strive to make accessibility a priority. If you look at the world of smartphones, you can easily see this. Both Android and Apple took products which were inaccessible to blind users and put in a lot of time and effort to create free screen readers for the blind. In both cases, it was completely an afterthought. The infrastructure wasn't there in their operating systems. They had to retrofit accessibility. After a while, as the operating systems evolved and accessibility was prioritized, those retrofits changed—accessibility became truly baked in, not just added on as workarounds, but as first-class features.</p><p>The problem is, all too many companies, products, and services remain in the state of unthought of when it comes to accessibility. Yes, an afterthought is better than no thought at all, but can you imagine what kind of world we would live in if accessibility and special needs weren't late to the game, but instead one of the building blocks from the start?</p><p>I, myself, feel complicated about being a blind accessibility advocate. I'm an introvert, shy if I don't know you, and like so many disabled people, I feel I am not my disability. Having that attitude is great. Don't get me wrong. Where it hurts us is in the realm of cringing at the thought of giving others a different perspective.</p><p>I know there are lots of disabilities and special needs. This article doesn't scratch the surface on needs, inaccessibility, or those who are putting accessibility first. I think we all should applaud those who put accessibility in at all, no matter whether it is an afterthought or from the beginning. Instead of feeling entitled and seeing accessibility as a right, maybe we should not only be grateful for the strides accessibility has made, but also try to help it along in polite ways. They say it takes a village when it comes to raising a child. How much more does a minority cause need everyone to advocate?</p>
+    </div>
+    <div class="post-tags">
+      <a href="../index.html">accessibility</a>
+      <a href="../index.html">disability</a>
+      <a href="../index.html">advocacy</a>
+      <a href="../index.html">afterthought</a>
+      <a href="../index.html">inclusion</a>
+    </div>
+    <a href="../index.html" class="back-link">&larr; Back to Home</a>
+
+    <section class="request-topic">
+      <h2>Have a topic you'd like me to write about?</h2>
+      <p>Help shape the blog — suggest a topic and I'll consider it for a future post.</p>
+      <a href="topic-request.html">Request a Topic</a>
+    </section>
+
+    <div class="reactions">
+      <p>Did you find this helpful?</p>
+      <button onclick="react('like')">👍 Like (<span id="likeCount">0</span>)</button>
+      <button onclick="react('dislike')">👎 Dislike (<span id="dislikeCount">0</span>)</button>
+      <button onclick="react('love')">❤️ Love (<span id="loveCount">0</span>)</button>
+      <p id="voteStatus"></p>
+    </div>
+
+    <script>
+      const postId = window.location.pathname.split('/').pop();
+      const storageKey = 'blindpov_reactions_' + postId;
+
+      function react(type) {
+        let votes = JSON.parse(localStorage.getItem(storageKey) || '{}');
+        votes[type] = (votes[type] || 0) + 1;
+        localStorage.setItem(storageKey, JSON.stringify(votes));
+        updateCounts(votes);
+      }
+
+      function updateCounts(votes) {
+        document.getElementById('likeCount').textContent = votes.like || 0;
+        document.getElementById('dislikeCount').textContent = votes.dislike || 0;
+        document.getElementById('loveCount').textContent = votes.love || 0;
+      }
+
+      // Load existing counts
+      const saved = JSON.parse(localStorage.getItem(storageKey) || '{}');
+      updateCounts(saved);
+    </script>
+
+    <script>
+      const postId = window.location.pathname.split('/').pop();
+      const voteKey = 'blindpov_vote_' + postId;
+
+      // Load counts and check if user has voted
+      function loadCounts() {
+        fetch('https://countapi.xyz/get/blindpov/' + postId + '_likes')
+          .then(r => r.json())
+          .then(data => document.getElementById('likeCount').textContent = data.value)
+          .catch(() => document.getElementById('likeCount').textContent = '0');
+
+        fetch('https://countapi.xyz/get/blindpov/' + postId + '_dislikes')
+          .then(r => r.json())
+          .then(data => document.getElementById('dislikeCount').textContent = data.value)
+          .catch(() => document.getElementById('dislikeCount').textContent = '0');
+
+        const hasVoted = localStorage.getItem(voteKey);
+        if (hasVoted) {
+          document.getElementById('voteStatus').textContent = 'You have already voted (' + hasVoted + '). Click again to change your vote.';
+        }
+      }
+
+      function vote(type) {
+        const hasVoted = localStorage.getItem(voteKey);
+
+        // If user voted before, remove their previous vote
+        if (hasVoted) {
+          fetch('https://countapi.xyz/hit/blindpov/' + postId + '_' + hasVoted + '/1')
+            .then(() => localStorage.removeItem(voteKey));
+        }
+
+        // Add new vote
+        fetch('https://countapi.xyz/hit/blindpov/' + postId + '_' + type + '/1')
+          .then(() => {
+            localStorage.setItem(voteKey, type);
+            document.getElementById('voteStatus').textContent = 'Thanks for your vote!';
+            loadCounts();
+          });
+      }
+
+      loadCounts();
+    </script>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Greg Osborne / blindpov. All rights reserved.</p>
+  </footer>
+
+
+
+<script src="https://giscus.app/client.js"
+        data-repo="cryptulus/blindpov"
+        data-repo-id="R_kgDOV78xzw"
+        data-category="General"
+        data-category-id="DIC_kwDOV78xz84DL94u"
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="bottom"
+        data-theme="preferred_color_scheme"
+        data-lang="en"
+        crossorigin="anonymous"
+        async>
+</script>
+</body>
+</html>
